@@ -1,5 +1,4 @@
-## Step 1: 
-**Assess Available Resources and Tools**
+## Step 1: Assess Available Resources and Tools**
 
 To begin, you need a clear understanding of the OpenStep 4.2 environment and the Next Computer's capabilities.
 
