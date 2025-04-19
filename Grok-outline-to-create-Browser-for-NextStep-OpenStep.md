@@ -18,8 +18,7 @@ The Next Computer (e.g., NeXTcube or NeXTstation) typically features a Motorola 
 
 **Headers**: AppKit and Foundation framework headers (e.g., <AppKit/AppKit.h>, <Foundation/Foundation.h>).
 
-## Step 2: 
-****Networking and Security
+## Step 2: Networking and Security
 
 Modern web browsing requires secure communication via HTTPS and TLS, neither of which OpenStep 4.2 supports natively.
 
